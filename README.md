@@ -1,4 +1,4 @@
-<img src="./assets/santiago.svg" width="100%" alt="Nicolás Rosales Grandón · Ingeniería en Informática, UTEM · Automatización, datos e IA">
+<img src="./assets/santiago-utem.svg" width="100%" alt="Nicolás Rosales Grandón · Ingeniería en Informática, UTEM · Automatización, datos e IA">
 
 Trabajo en **automatización de procesos y análisis de datos**. En Grupo GTD creé dos flujos para enviar avisos de Excel a Teams y una herramienta que detecta diferencias entre listas de asistencia y registros de personal.
 
